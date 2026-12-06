@@ -1,5 +1,6 @@
 # Chinese AI models
 List of Chinese AI models
+This list is based on information from Telegram channel [Китайский Искусственный Интеллект | 中国人工智能](https://t.me/chinese_ai_news) and VK group [Китайский Искусственный Интеллект | 中国人工智能](https://vk.ru/club236667139)
 
 ## LLMs
 
